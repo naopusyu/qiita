@@ -1,10 +1,10 @@
 ---
 title: GitLab CIのtriggerを使って別のパイプラインを起動してみる
 tags:
-  - 'GitLab'
+  - GitLab
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-01T23:11:18+09:00'
+id: 36e680aeaf049f4fe041
 organization_url_name: null
 slide: false
 ignorePublish: false

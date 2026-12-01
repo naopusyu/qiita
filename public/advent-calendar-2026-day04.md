@@ -1,10 +1,10 @@
 ---
 title: GitHubからパッチファイルを取得して適用する方法
 tags:
-  - 'GitHub'
+  - GitHub
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-01T23:11:18+09:00'
+id: 6dc53fc4768c0eb150d4
 organization_url_name: null
 slide: false
 ignorePublish: false
