@@ -3,8 +3,8 @@ title: Qiitaの記事をGitHubで管理する
 tags:
   - Qiita
   - GitHub
-private: true
-updated_at: '2026-11-30T23:50:56+09:00'
+private: false
+updated_at: '2026-12-01T07:10:52+09:00'
 id: 96532b6da344e6f9f9b0
 organization_url_name: null
 slide: false
