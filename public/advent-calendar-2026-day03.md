@@ -3,8 +3,8 @@ title: Composerの設定ファイルは切り替えられるらしいので試�
 tags:
   - PHP
   - Composer
-private: true
-updated_at: '2026-12-01T23:11:18+09:00'
+private: false
+updated_at: '2026-12-03T07:10:52+09:00'
 id: 03f51ac78e01a76b5bee
 organization_url_name: null
 slide: false
