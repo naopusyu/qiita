@@ -2,8 +2,8 @@
 title: GitLab CIでGit cloneをスキップする方法
 tags:
   - GitLab
-private: true
-updated_at: '2026-12-01T23:11:18+09:00'
+private: false
+updated_at: '2026-12-06T07:09:06+09:00'
 id: 295ae88f0566f1e266e6
 organization_url_name: null
 slide: false
