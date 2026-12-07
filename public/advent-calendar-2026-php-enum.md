@@ -3,9 +3,9 @@ title: 改めて理解するPHPのEnum
 tags:
   - PHP
   - enum
-private: true
-updated_at: '2026-12-08T01:07:11+09:00'
-id: 603e2c5332f2365e1047
+private: false
+updated_at: ''
+id: null
 organization_url_name: null
 slide: false
 ignorePublish: false
