@@ -3,8 +3,8 @@ title: C#をインストールしてHello Worldを出してみた
 tags:
   - C#
   - HelloWorld
-private: true
-updated_at: '2026-12-01T23:11:18+09:00'
+private: false
+updated_at: '2026-12-07T07:09:53+09:00'
 id: 2c024c94630d26c9d737
 organization_url_name: null
 slide: false
