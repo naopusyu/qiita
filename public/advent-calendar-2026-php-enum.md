@@ -2,6 +2,7 @@
 title: 改めて理解するPHPのEnum
 tags:
   - PHP
+  - Enum
 private: true
 updated_at: ''
 id: null
