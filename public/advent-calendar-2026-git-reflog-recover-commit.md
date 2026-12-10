@@ -2,8 +2,8 @@
 title: git reflogを使って消えたコミットを復元する
 tags:
   - Git
-private: true
-updated_at: '2026-12-01T23:11:18+09:00'
+private: false
+updated_at: '2026-12-10T07:06:13+09:00'
 id: efa48b10c2af96bf2b64
 organization_url_name: null
 slide: false

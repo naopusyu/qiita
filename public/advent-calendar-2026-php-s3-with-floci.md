@@ -3,8 +3,8 @@ title: Flociを使ってPHPからS3のファイル操作を行ってみる
 tags:
   - PHP
   - floci
-private: true
-updated_at: '2026-12-01T23:11:20+09:00'
+private: false
+updated_at: '2026-12-09T07:07:55+09:00'
 id: 408e3e1e636739f5e064
 organization_url_name: null
 slide: false
