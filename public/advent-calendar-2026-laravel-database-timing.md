@@ -4,7 +4,7 @@ tags:
   - PHP
   - Laravel
 private: false
-updated_at: '2026-12-12T20:31:54+09:00'
+updated_at: '2026-12-12T21:03:49+09:00'
 id: a86d1e8ae6fb2e957e65
 organization_url_name: null
 slide: false
