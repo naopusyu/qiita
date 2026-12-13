@@ -3,10 +3,10 @@ title: PHPStanとPestで型カバレッジを計測してみる
 tags:
   - PHP
   - PHPStan
-  - Pest
+  - pest
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-13T11:14:26+09:00'
+id: 1df4955db220fedf0bb5
 organization_url_name: null
 slide: false
 ignorePublish: false
