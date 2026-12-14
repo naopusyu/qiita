@@ -4,8 +4,8 @@ tags:
   - PHP
   - PHPUnit
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-14T23:38:22+09:00'
+id: 4df8f60b3bc81d26aac5
 organization_url_name: null
 slide: false
 ignorePublish: false
