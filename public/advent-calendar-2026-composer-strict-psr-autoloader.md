@@ -3,8 +3,8 @@ title: Composer 2.11でPSR-4違反時にコマンドを異常終了させる設�
 tags:
   - PHP
   - Composer
-private: true
-updated_at: '2026-12-13T22:02:28+09:00'
+private: false
+updated_at: '2026-12-14T07:06:08+09:00'
 id: 41c1281d36afbf0773de
 organization_url_name: null
 slide: false
