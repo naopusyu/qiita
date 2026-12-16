@@ -3,8 +3,8 @@ title: PHPStanの--fixオプションを試してみた
 tags:
   - PHP
   - PHPStan
-private: true
-updated_at: '2026-12-15T23:33:15+09:00'
+private: false
+updated_at: '2026-12-16T07:08:14+09:00'
 id: 42c420272c50119a4eed
 organization_url_name: null
 slide: false
