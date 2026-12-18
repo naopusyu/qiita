@@ -1,10 +1,10 @@
 ---
-title: 'PHPの戻り値型に false・true・null を指定できるのはいつから？'
+title: PHPの戻り値型に false・true・null を指定できるのはいつから？
 tags:
   - PHP
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-18T22:28:14+09:00'
+id: 54b6a94afd1a7439bdfb
 organization_url_name: null
 slide: false
 ignorePublish: false
