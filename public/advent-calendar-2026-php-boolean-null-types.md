@@ -120,12 +120,14 @@ var_dump(example());
 ## 環境
 
 実行する環境は以下の通りです。
-- Union Typesの導入前のPHP 7.4から最新のPHP 8.6までとする
+- Union Typesの導入前のPHP 7.4からPHP 8.6までとする
 - 各バージョンの環境はDocker Imageを使います
 
 ## 実行
 
 以下のコマンドで一括で実行します。
+
+※ 普段fishを使っているため、fishの構文で記載しています。
 
 ```sh
 for php_version in 7.4 8.0 8.1 8.2 8.3 8.4 8.5 8.6
