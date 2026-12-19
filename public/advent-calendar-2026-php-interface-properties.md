@@ -3,8 +3,8 @@ title: PHPのインターフェイスにプロパティを定義できること�
 tags:
   - PHP
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-19T16:42:06+09:00'
+id: 534177ae0359a79a243b
 organization_url_name: null
 slide: false
 ignorePublish: false
