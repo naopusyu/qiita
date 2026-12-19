@@ -2,10 +2,10 @@
 title: ReflectionのsetAccessible()はもう必要ない、Rectorで削除する
 tags:
   - PHP
-  - Rector
+  - rector
 private: false
-updated_at: ''
-id: null
+updated_at: '2026-12-19T14:50:32+09:00'
+id: 70dcbb2ad424b3856be4
 organization_url_name: null
 slide: false
 ignorePublish: false
