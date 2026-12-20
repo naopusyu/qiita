@@ -75,7 +75,7 @@ https://packagist.org/extensions
 
 ## composer.jsonで必要な拡張機能を指定する
 
-PIEでは、パッケージ名を指定してPHP拡張機能をインストールするだけでなく、`composer.json`に記載されているPHP拡張機能のインストールをすることもできます。
+PIEでは、`composer.json`に記載したPHPの拡張機能もインストールできます。
 
 今回は以下の`composer.json`を用意します。
 
@@ -92,15 +92,13 @@ PIEでは、パッケージ名を指定してPHP拡張機能をインストー�
 }
 ```
 
+:::note info
 引数なしの`pie install`では`composer.lock`も必要です。
-まず、`composer.json`を保存したディレクトリでロックファイルを作成します。
-RedisとXdebugはこのあとPIEでインストールするので、ロックファイルを作るときはこの2つの拡張機能の要件チェックをスキップする必要があります。
+`composer.json`と合わせて、`composer.lock`も作成しておいてください。
+:::
 
-```sh
-composer update --no-install --ignore-platform-req=ext-redis --ignore-platform-req=ext-xdebug
-```
-
-`composer.json`と`composer.lock`があるディレクトリで、パッケージを指定せずに`pie install`を実行します。
+作成した`composer.json`と`composer.lock`があるディレクトリで、パッケージを指定せずに`pie install`を実行します。
+実行は先ほどのDockerの環境を使います。
 
 ```sh
 pie install
@@ -115,9 +113,9 @@ php -m | grep redis
 redis
 ```
 
-## PIEでインストールしたPHP拡張機能のバージョンを確認する
+## PIEでインストールしたPHPの拡張機能のバージョンを確認する
 
-PIEでインストールしたPHP拡張機能のバージョンは`pie show`で確認できます。
+PIEでインストールしたPHPの拡張機能のバージョンは`pie show`で確認できます。
 
 ```sh
 pie show
