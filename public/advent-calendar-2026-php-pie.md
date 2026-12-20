@@ -45,7 +45,7 @@ RUN apt-get update \
     && rm -rf /var/lib/apt/lists/*
 ```
 
-Dockerイメージをビルドしてコンテナを起動したら、`pie --version` でバージョンを確認します。
+Dockerイメージをビルドしてコンテナを起動したら、`pie --version`でバージョンを確認します。
 
 ```sh
 docker build -t php-pie .
@@ -62,7 +62,7 @@ pie --version
 pie install xdebug/xdebug
 ```
 
-最後に、`php -m` でXdebugが読み込まれていることを確認します。
+最後に、`php -m`でXdebugが読み込まれていることを確認します。
 
 ```sh
 php -m | grep xdebug
@@ -72,6 +72,64 @@ xdebug
 PIEに対応しているほかの拡張機能は、Packagistの以下のページで確認できます。
 
 https://packagist.org/extensions
+
+## composer.jsonで必要な拡張機能を指定する
+
+PIEでは、パッケージ名を指定してPHP拡張機能をインストールするだけでなく、`composer.json`に記載されているPHP拡張機能のインストールをすることもできます。
+
+今回は以下の`composer.json`を用意します。
+
+```json
+{
+    "name": "example/pie-demo",
+    "require": {
+        "php": "^8.5",
+        "ext-redis": "*"
+    },
+    "require-dev": {
+        "ext-xdebug": "*"
+    }
+}
+```
+
+引数なしの`pie install`では`composer.lock`も必要です。
+まず、`composer.json`を保存したディレクトリでロックファイルを作成します。
+RedisとXdebugはこのあとPIEでインストールするので、ロックファイルを作るときはこの2つの拡張機能の要件チェックをスキップする必要があります。
+
+```sh
+composer update --no-install --ignore-platform-req=ext-redis --ignore-platform-req=ext-xdebug
+```
+
+`composer.json`と`composer.lock`があるディレクトリで、パッケージを指定せずに`pie install`を実行します。
+
+```sh
+pie install
+```
+
+インストールが終わったら、先ほどと同じように`php -m`で確認します。
+
+```sh
+php -m | grep xdebug
+xdebug
+php -m | grep redis
+redis
+```
+
+## PIEでインストールしたPHP拡張機能のバージョンを確認する
+
+PIEでインストールしたPHP拡張機能のバージョンは`pie show`で確認できます。
+
+```sh
+pie show
+🥧 PHP Installer for Extensions (PIE) 1.6.4, from The PHP Foundation
+You are running PHP 8.5.14
+Target PHP installation: 8.5.14 nts, on Linux/OSX/etc arm64 (from /usr/local/bin/php)
+Tip: to include extensions in this list that PIE does not manage, use the --all flag.
+
+Loaded PIE extensions:
+  redis:6.3.0 (from 🥧 phpredis/phpredis:6.3.0 ✅)
+  xdebug:3.5.3 (from 🥧 xdebug/xdebug:3.5.3 ✅)
+```
 
 ## まとめ
 
