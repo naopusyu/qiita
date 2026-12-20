@@ -4,8 +4,8 @@ tags:
   - PHP
   - Composer
 private: true
-updated_at: ''
-id: null
+updated_at: '2026-12-20T15:40:56+09:00'
+id: 2347edf35dd457ef9302
 organization_url_name: null
 slide: false
 ignorePublish: false
