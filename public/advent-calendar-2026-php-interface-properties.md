@@ -2,8 +2,8 @@
 title: PHPのインターフェイスにプロパティを定義できることを知った
 tags:
   - PHP
-private: true
-updated_at: '2026-12-19T16:42:06+09:00'
+private: false
+updated_at: '2026-12-20T07:07:29+09:00'
 id: 534177ae0359a79a243b
 organization_url_name: null
 slide: false
