@@ -3,8 +3,8 @@ title: PIE（PHP Installer for Extensions）はいったいなんなのか
 tags:
   - PHP
   - Composer
-private: true
-updated_at: '2026-12-20T15:40:56+09:00'
+private: false
+updated_at: '2026-12-21T07:06:45+09:00'
 id: 2347edf35dd457ef9302
 organization_url_name: null
 slide: false
