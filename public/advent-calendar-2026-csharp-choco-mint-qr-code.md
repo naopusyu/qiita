@@ -4,8 +4,8 @@ tags:
   - C#
   - .NET
   - QRcode
-  - QRコード
   - CLI
+  - 個人開発
 private: true
 updated_at: '2026-12-22T01:46:49+09:00'
 id: bcb9bda7f64a03eeb78f
