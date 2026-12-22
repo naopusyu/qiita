@@ -2,8 +2,8 @@
 title: PHP 8.1から8.6までのreadonlyの進化の歴史
 tags:
   - PHP
-private: true
-updated_at: '2026-12-20T19:01:25+09:00'
+private: false
+updated_at: '2026-12-22T07:07:55+09:00'
 id: 38617efe0f80f6adc1bf
 organization_url_name: null
 slide: false
