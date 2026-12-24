@@ -2,8 +2,8 @@
 title: PHPの非対称可視性とプロパティフックの違い
 tags:
   - PHP
-private: true
-updated_at: '2026-12-20T23:40:56+09:00'
+private: false
+updated_at: '2026-12-23T07:05:51+09:00'
 id: 4cf0f8cad10e2c7a16a7
 organization_url_name: null
 slide: false
